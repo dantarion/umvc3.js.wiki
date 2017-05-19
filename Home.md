@@ -15,3 +15,4 @@ Welcome to the umvc3.js wiki!
 | .cpu     | 0%   | 0%      | Low interest |
 | .sht     | 0%   | 0%      | Low interest |
 | .cpi     | 0%   | 0%      | Low interest |
+| .lsh     | 0%   | 0%      | Low interest |
