@@ -11,7 +11,7 @@ Welcome to the umvc3.js wiki!
 | .ccm     | 100% | 0%      | Needs labels for block params |
 | .cli     | 100% | 0%      | 0% Tested in game, no way to visualize |
 | .chs     | 80%  | 0%      | Low interest, many unknowns |
-| .ati     | 0%   | 0%      | Documented on subreddit wiki |
+| .ati     | 80%   | 0%      | Many unknowns |
 | .cpu     | 0%   | 0%      | Low interest |
 | .sht     | 0%   | 0%      | Low interest |
 | .cpi     | 0%   | 0%      | Low interest |
